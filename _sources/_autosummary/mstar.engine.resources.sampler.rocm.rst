@@ -1,7 +1,7 @@
-mstar.model.waypoint.ring\_geometry
+mstar.engine.resources.sampler.rocm
 ===================================
 
-.. automodule:: mstar.model.waypoint.ring_geometry
+.. automodule:: mstar.engine.resources.sampler.rocm
 
    
    
@@ -13,8 +13,8 @@ mstar.model.waypoint.ring\_geometry
 
    .. autosummary::
    
-      describe_ring_memory
-      ring_memory_bytes
+      sampling_from_probs
+      sampling_op
    
    
 

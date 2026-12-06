@@ -8,7 +8,7 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" /><meta name="viewport" content="width=device-width, initial-scale=1" />
 
-    <title>mstar.model.waypoint.components &#8212; M* v0.2.1 Documentation</title>
+    <title>mstar.model.waypoint.components &#8212; M* v0.3.0 Documentation</title>
   
   
   
@@ -40,7 +40,7 @@
   <link rel="preload" as="script" href="../_static/scripts/bootstrap.js?digest=90905a2f556bf617f1a9" />
 <link rel="preload" as="script" href="../_static/scripts/pydata-sphinx-theme.js?digest=90905a2f556bf617f1a9" />
 
-    <script src="../_static/documentation_options.js?v=c480a563"></script>
+    <script src="../_static/documentation_options.js?v=83a61292"></script>
     <script src="../_static/doctools.js?v=fd6eb6e6"></script>
     <script src="../_static/sphinx_highlight.js?v=6ffebe34"></script>
     <script src="../_static/clipboard.min.js?v=a7894cd8"></script>
@@ -54,8 +54,8 @@
     <link rel="prev" title="mstar.model.waypoint.checkpoint" href="mstar.model.waypoint.checkpoint.html" />
   <meta name="viewport" content="width=device-width, initial-scale=1"/>
   <meta name="docsearch:language" content="en"/>
-  <meta name="docsearch:version" content="0.2.1" />
-    <meta name="docbuild:last-update" content="Nov 22, 2026"/>
+  <meta name="docsearch:version" content="0.3.0" />
+    <meta name="docbuild:last-update" content="Dec 06, 2026"/>
   
     
     <script src="../_static/searchtools.js"></script>
@@ -180,7 +180,7 @@
   
   
   
-    <p class="title logo__title">M* v0.2.1 Documentation</p>
+    <p class="title logo__title">M* v0.3.0 Documentation</p>
   
 </a></div>
         <div class="sidebar-primary-item">
@@ -222,6 +222,7 @@
 <li class="toctree-l4"><a class="reference internal" href="mstar.api_server.openai.serving_speech.html">mstar.api_server.openai.serving_speech</a></li>
 <li class="toctree-l4"><a class="reference internal" href="mstar.api_server.openai.serving_videos.html">mstar.api_server.openai.serving_videos</a></li>
 <li class="toctree-l4"><a class="reference internal" href="mstar.api_server.openai.speech_chunking.html">mstar.api_server.openai.speech_chunking</a></li>
+<li class="toctree-l4"><a class="reference internal" href="mstar.api_server.openai.unicode_marks.html">mstar.api_server.openai.unicode_marks</a></li>
 </ul>
 </details></li>
 <li class="toctree-l3"><a class="reference internal" href="mstar.api_server.request_types.html">mstar.api_server.request_types</a></li>
@@ -254,7 +255,7 @@
 <li class="toctree-l3"><a class="reference internal" href="mstar.engine.accelerator_graph_backend.html">mstar.engine.accelerator_graph_backend</a></li>
 <li class="toctree-l3"><a class="reference internal" href="mstar.engine.chunking.html">mstar.engine.chunking</a></li>
 <li class="toctree-l3"><a class="reference internal" href="mstar.engine.fp32_precision.html">mstar.engine.fp32_precision</a></li>
-<li class="toctree-l3"><a class="reference internal" href="mstar.engine.node_dtype.html">mstar.engine.node_dtype</a></li>
+<li class="toctree-l3"><a class="reference internal" href="mstar.engine.precision.html">mstar.engine.precision</a></li>
 <li class="toctree-l3 has-children"><a class="reference internal" href="mstar.engine.resources.html">mstar.engine.resources</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
 <li class="toctree-l4"><a class="reference internal" href="mstar.engine.resources.admission.html">mstar.engine.resources.admission</a></li>
 <li class="toctree-l4"><a class="reference internal" href="mstar.engine.resources.attn.html">mstar.engine.resources.attn</a></li>
@@ -269,6 +270,7 @@
 <li class="toctree-l4"><a class="reference internal" href="mstar.engine.resources.runner.html">mstar.engine.resources.runner</a></li>
 <li class="toctree-l4"><a class="reference internal" href="mstar.engine.resources.sampler.html">mstar.engine.resources.sampler</a></li>
 <li class="toctree-l4"><a class="reference internal" href="mstar.engine.resources.sequence_shard.html">mstar.engine.resources.sequence_shard</a></li>
+<li class="toctree-l4"><a class="reference internal" href="mstar.engine.resources.sized.html">mstar.engine.resources.sized</a></li>
 <li class="toctree-l4"><a class="reference internal" href="mstar.engine.resources.spec.html">mstar.engine.resources.spec</a></li>
 <li class="toctree-l4"><a class="reference internal" href="mstar.engine.resources.step.html">mstar.engine.resources.step</a></li>
 </ul>
@@ -319,6 +321,7 @@
 <li class="toctree-l3 has-children"><a class="reference internal" href="mstar.model.glm52.html">mstar.model.glm52</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
 <li class="toctree-l4"><a class="reference internal" href="mstar.model.glm52.components.html">mstar.model.glm52.components</a></li>
 <li class="toctree-l4"><a class="reference internal" href="mstar.model.glm52.config.html">mstar.model.glm52.config</a></li>
+<li class="toctree-l4"><a class="reference internal" href="mstar.model.glm52.tests.html">mstar.model.glm52.tests</a></li>
 <li class="toctree-l4"><a class="reference internal" href="mstar.model.glm52.weight_loader.html">mstar.model.glm52.weight_loader</a></li>
 </ul>
 </details></li>
@@ -345,7 +348,6 @@
 </details></li>
 <li class="toctree-l3 has-children"><a class="reference internal" href="mstar.model.lingbot_world.html">mstar.model.lingbot_world</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
 <li class="toctree-l4"><a class="reference internal" href="mstar.model.lingbot_world.components.html">mstar.model.lingbot_world.components</a></li>
-<li class="toctree-l4"><a class="reference internal" href="mstar.model.lingbot_world.config.html">mstar.model.lingbot_world.config</a></li>
 </ul>
 </details></li>
 <li class="toctree-l3 has-children"><a class="reference internal" href="mstar.model.ltx2_5.html">mstar.model.ltx2_5</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
@@ -403,6 +405,10 @@
 <li class="toctree-l4"><a class="reference internal" href="mstar.model.pi05.kernels.html">mstar.model.pi05.kernels</a></li>
 </ul>
 </details></li>
+<li class="toctree-l3 has-children"><a class="reference internal" href="mstar.model.qwen3.html">mstar.model.qwen3</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
+<li class="toctree-l4"><a class="reference internal" href="mstar.model.qwen3.tests.html">mstar.model.qwen3.tests</a></li>
+</ul>
+</details></li>
 <li class="toctree-l3 has-children"><a class="reference internal" href="mstar.model.qwen3_5.html">mstar.model.qwen3_5</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
 <li class="toctree-l4"><a class="reference internal" href="mstar.model.qwen3_5.components.html">mstar.model.qwen3_5.components</a></li>
 <li class="toctree-l4"><a class="reference internal" href="mstar.model.qwen3_5.video.html">mstar.model.qwen3_5.video</a></li>
@@ -438,7 +444,6 @@
 <li class="toctree-l4"><a class="reference internal" href="mstar.model.waypoint.checkpoint.html">mstar.model.waypoint.checkpoint</a></li>
 <li class="toctree-l4 current active"><a class="current reference internal" href="#">mstar.model.waypoint.components</a></li>
 <li class="toctree-l4"><a class="reference internal" href="mstar.model.waypoint.config.html">mstar.model.waypoint.config</a></li>
-<li class="toctree-l4"><a class="reference internal" href="mstar.model.waypoint.ring_geometry.html">mstar.model.waypoint.ring_geometry</a></li>
 </ul>
 </details></li>
 <li class="toctree-l3 has-children"><a class="reference internal" href="mstar.model.whisper.html">mstar.model.whisper</a><details><summary><span class="toctree-toggle" role="presentation"><i class="fa-solid fa-chevron-down"></i></span></summary><ul>
@@ -473,6 +478,7 @@
 <li class="toctree-l3"><a class="reference internal" href="mstar.utils.device.html">mstar.utils.device</a></li>
 <li class="toctree-l3"><a class="reference internal" href="mstar.utils.exitcode.html">mstar.utils.exitcode</a></li>
 <li class="toctree-l3"><a class="reference internal" href="mstar.utils.fast_tokenize.html">mstar.utils.fast_tokenize</a></li>
+<li class="toctree-l3"><a class="reference internal" href="mstar.utils.flashinfer_rocm.html">mstar.utils.flashinfer_rocm</a></li>
 <li class="toctree-l3"><a class="reference internal" href="mstar.utils.fp8_block.html">mstar.utils.fp8_block</a></li>
 <li class="toctree-l3"><a class="reference internal" href="mstar.utils.gc_freeze.html">mstar.utils.gc_freeze</a></li>
 <li class="toctree-l3"><a class="reference internal" href="mstar.utils.generation_kwargs.html">mstar.utils.generation_kwargs</a></li>
@@ -779,7 +785,7 @@
 </ul>
 </li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#mstar.model.waypoint.components.WaypointAttention"><code class="docutils literal notranslate"><span class="pre">WaypointAttention</span></code></a><ul class="pst-show_toc_level nav section-nav flex-column">
-<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#mstar.model.waypoint.components.WaypointAttention.bind_resources"><code class="docutils literal notranslate"><span class="pre">WaypointAttention.bind_resources()</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#mstar.model.waypoint.components.WaypointAttention.bind_state"><code class="docutils literal notranslate"><span class="pre">WaypointAttention.bind_state()</span></code></a></li>
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#mstar.model.waypoint.components.WaypointAttention.forward"><code class="docutils literal notranslate"><span class="pre">WaypointAttention.forward()</span></code></a></li>
 </ul>
 </li>
@@ -830,17 +836,13 @@
 uniformly: it takes the patched <strong>fused QKV</strong> and keeps the unpatched
 <strong>packed</strong> <code class="docutils literal notranslate"><span class="pre">MLPFusion.fc1</span></code>, since that patch splits a weight the checkpoint
 stores packed. The two forms are algebraically identical.</p>
-<p><strong>Nothing here owns the world state.</strong> The ring KV cache and the FlexAttention
-kernel are engine resources (<code class="docutils literal notranslate"><span class="pre">engine/resources/kv/ring/</span></code>,
-<code class="docutils literal notranslate"><span class="pre">engine/resources/attn/flex.py</span></code>) bound onto <code class="docutils literal notranslate"><span class="pre">WaypointDiT</span></code> and its 24
-<code class="docutils literal notranslate"><span class="pre">WaypointAttention</span></code> layers at load by <code class="docutils literal notranslate"><span class="pre">NodeSubmodule.bind_node_resources</span></code>.
-That keeps the rings out of the module tree, where <code class="docutils literal notranslate"><span class="pre">to_empty(device)</span></code>,
+<p><strong>Nothing here owns the world state.</strong> The model declares it, and the 24
+<code class="docutils literal notranslate"><span class="pre">WaypointAttention</span></code> layers reach the engine’s ring of frames through the
+state handle <code class="docutils literal notranslate"><span class="pre">NodeSubmodule.bind_node_state</span></code> gives them at load. That keeps
+the rings out of the module tree, where <code class="docutils literal notranslate"><span class="pre">to_empty(device)</span></code>,
 <code class="docutils literal notranslate"><span class="pre">state_dict()</span></code> and the weight loader would each have a buffer of ours to
-leave holding garbage.</p>
-<p><code class="docutils literal notranslate"><span class="pre">taehv.py</span></code> is the exception: a streaming AE session is per-request Python
-state, held in <code class="docutils literal notranslate"><span class="pre">PerRequestState</span></code> by the two VAE nodes and dropped with the
-request. Its <code class="docutils literal notranslate"><span class="pre">taehv</span></code> imports are deferred, so this package imports without
-the upstream package installed.</p>
+leave holding garbage. <code class="docutils literal notranslate"><span class="pre">taehv.py</span></code>’s <code class="docutils literal notranslate"><span class="pre">taehv</span></code> imports are deferred, so this
+package imports without the upstream package installed.</p>
 <dl class="py class">
 <dt class="sig sig-object py" id="mstar.model.waypoint.components.AdaLN">
 <span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">mstar.model.waypoint.components.</span></span><span class="sig-name descname"><span class="pre">AdaLN</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">dim</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/mstar/model/waypoint/components/layers.html#AdaLN"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#mstar.model.waypoint.components.AdaLN" title="Link to this definition">#</a></dt>
@@ -1149,7 +1151,7 @@ loader’s concat into <code class="docutils literal notranslate"><span class="p
 <span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">mstar.model.waypoint.components.</span></span><span class="sig-name descname"><span class="pre">NoiseConditioner</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">dim</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">fourier_dim</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">512</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">base</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">10_000.0</span></span></em>, <em class="sig-param"><span class="keyword-only-separator o"><abbr title="Keyword-only parameters separator (PEP 3102)"><span class="pre">*</span></abbr></span></em>, <em class="sig-param"><span class="n"><span class="pre">reference_compat</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">False</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">cached_sigmas</span></span><span class="o"><span class="pre">=</span></span><span class="default_value"><span class="pre">()</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/mstar/model/waypoint/components/layers.html#NoiseConditioner"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#mstar.model.waypoint.components.NoiseConditioner" title="Link to this definition">#</a></dt>
 <dd><p>Bases: <a class="reference external" href="https://docs.pytorch.org/docs/stable/generated/torch.nn.Module.html#torch.nn.Module" title="(in PyTorch v2.15)"><code class="xref py py-class docutils literal notranslate"><span class="pre">Module</span></code></a></p>
 <p>sigma -&gt; Fourier features -&gt; MLP, the DiT’s only noise-level input.</p>
-<p>fp32 island: <code class="docutils literal notranslate"><span class="pre">FP32_MODULE_PATHS</span></code> pins <code class="docutils literal notranslate"><span class="pre">self.mlp</span></code> back to fp32 after the
+<p>fp32 island: <code class="docutils literal notranslate"><span class="pre">FP32_MODULE_PATHS</span></code> keeps <code class="docutils literal notranslate"><span class="pre">self.mlp</span></code> fp32 under the
 serving bf16 cast, and the body runs under <code class="docutils literal notranslate"><span class="pre">autocast(enabled=False)</span></code> on a
 <code class="docutils literal notranslate"><span class="pre">.float()</span></code> sigma and, eagerly, under <code class="docutils literal notranslate"><span class="pre">fp32_matmul_highest</span></code> (a batched
 call rounds through TF32 at <code class="docutils literal notranslate"><span class="pre">'high'</span></code>, and cuBLAS 13 on a B200 rounds
@@ -1290,7 +1292,7 @@ under the DiT rather than once per block.</p>
 <dt class="sig sig-object py" id="mstar.model.waypoint.components.WaypointAttention">
 <span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">mstar.model.waypoint.components.</span></span><span class="sig-name descname"><span class="pre">WaypointAttention</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">config</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">layer_idx</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/mstar/model/waypoint/components/attention.html#WaypointAttention"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#mstar.model.waypoint.components.WaypointAttention" title="Link to this definition">#</a></dt>
 <dd><p>Bases: <a class="reference external" href="https://docs.pytorch.org/docs/stable/generated/torch.nn.Module.html#torch.nn.Module" title="(in PyTorch v2.15)"><code class="xref py py-class docutils literal notranslate"><span class="pre">Module</span></code></a></p>
-<p>One layer of causal frame attention over the ring KV cache.</p>
+<p>One layer of causal frame attention over the world’s ring of frames.</p>
 <p><code class="docutils literal notranslate"><span class="pre">x</span></code> is <code class="docutils literal notranslate"><span class="pre">[B,</span> <span class="pre">N*T,</span> <span class="pre">D]</span></code> (N frames of T tokens, flattened; N is 1 for every
 served call) and the head layout inside is <code class="docutils literal notranslate"><span class="pre">[B,</span> <span class="pre">H,</span> <span class="pre">N*T,</span> <span class="pre">d_head]</span></code>, 32 query
 heads over 16 KV heads.</p>
@@ -1303,15 +1305,11 @@ heads over 16 KV heads.</p>
 </dd>
 </dl>
 <dl class="py method">
-<dt class="sig sig-object py" id="mstar.model.waypoint.components.WaypointAttention.bind_resources">
-<span class="sig-name descname"><span class="pre">bind_resources</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">resources</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/mstar/model/waypoint/components/attention.html#WaypointAttention.bind_resources"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#mstar.model.waypoint.components.WaypointAttention.bind_resources" title="Link to this definition">#</a></dt>
-<dd><p>Resolve the two resources this layer calls.</p>
-<p><code class="docutils literal notranslate"><span class="pre">NodeSubmodule.bind_node_resources</span></code> walks <code class="docutils literal notranslate"><span class="pre">self.modules()</span></code>, so one
-bind on the submodule reaches all 24 layers. <code class="docutils literal notranslate"><span class="pre">.get</span></code>: a layer may be
-bound on a node that owns only some of them.</p>
-<dl class="field-list simple">
+<dt class="sig sig-object py" id="mstar.model.waypoint.components.WaypointAttention.bind_state">
+<span class="sig-name descname"><span class="pre">bind_state</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">handles</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/mstar/model/waypoint/components/attention.html#WaypointAttention.bind_state"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#mstar.model.waypoint.components.WaypointAttention.bind_state" title="Link to this definition">#</a></dt>
+<dd><dl class="field-list simple">
 <dt class="field-odd">Parameters<span class="colon">:</span></dt>
-<dd class="field-odd"><p><strong>resources</strong> (<a class="reference external" href="https://docs.python.org/3.12/library/stdtypes.html#dict" title="(in Python v3.12)"><em>dict</em></a>)</p>
+<dd class="field-odd"><p><strong>handles</strong> (<a class="reference external" href="https://docs.python.org/3.12/library/collections.abc.html#collections.abc.Mapping" title="(in Python v3.12)"><em>Mapping</em></a><em>[</em><a class="reference external" href="https://docs.python.org/3.12/library/stdtypes.html#str" title="(in Python v3.12)"><em>str</em></a><em>, </em><a class="reference external" href="https://docs.python.org/3.12/library/typing.html#typing.Any" title="(in Python v3.12)"><em>Any</em></a><em>]</em>)</p>
 </dd>
 <dt class="field-even">Return type<span class="colon">:</span></dt>
 <dd class="field-even"><p>None</p>
@@ -1321,17 +1319,14 @@ bound on a node that owns only some of them.</p>
 
 <dl class="py method">
 <dt class="sig sig-object py" id="mstar.model.waypoint.components.WaypointAttention.forward">
-<span class="sig-name descname"><span class="pre">forward</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">x</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">frame_pos</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">rope_angles</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">v1</span></span></em>, <em class="sig-param"><span class="keyword-only-separator o"><abbr title="Keyword-only parameters separator (PEP 3102)"><span class="pre">*</span></abbr></span></em>, <em class="sig-param"><span class="n"><span class="pre">commit</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/mstar/model/waypoint/components/attention.html#WaypointAttention.forward"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#mstar.model.waypoint.components.WaypointAttention.forward" title="Link to this definition">#</a></dt>
+<span class="sig-name descname"><span class="pre">forward</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">x</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">rope_angles</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">v1</span></span></em>, <em class="sig-param"><span class="keyword-only-separator o"><abbr title="Keyword-only parameters separator (PEP 3102)"><span class="pre">*</span></abbr></span></em>, <em class="sig-param"><span class="n"><span class="pre">commit</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/mstar/model/waypoint/components/attention.html#WaypointAttention.forward"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#mstar.model.waypoint.components.WaypointAttention.forward" title="Link to this definition">#</a></dt>
 <dd><p><code class="docutils literal notranslate"><span class="pre">x</span></code> <code class="docutils literal notranslate"><span class="pre">[B,</span> <span class="pre">N*T,</span> <span class="pre">D]</span></code> -&gt; <code class="docutils literal notranslate"><span class="pre">(out</span> <span class="pre">[B,</span> <span class="pre">N*T,</span> <span class="pre">D],</span> <span class="pre">v1</span> <span class="pre">[B,</span> <span class="pre">H_kv,</span> <span class="pre">N*T,</span> <span class="pre">d_head])</span></code>.</p>
-<p><code class="docutils literal notranslate"><span class="pre">frame_pos</span></code> is the <code class="docutils literal notranslate"><span class="pre">[B]</span></code> int64 ring clock; <code class="docutils literal notranslate"><span class="pre">v1</span></code> is <code class="docutils literal notranslate"><span class="pre">None</span></code> at
-layer 0 and layer 0’s pre-lerp V thereafter. Both stay arguments rather
-than cursors the KV resource keeps: a cursor that drifts from the
-caller does not raise, it rewrites history.</p>
+<p><code class="docutils literal notranslate"><span class="pre">v1</span></code> is <code class="docutils literal notranslate"><span class="pre">None</span></code> at layer 0 and layer 0’s pre-lerp V thereafter.
+<code class="docutils literal notranslate"><span class="pre">commit</span></code> keeps this pass’s K/V in the ring.</p>
 <dl class="field-list simple">
 <dt class="field-odd">Parameters<span class="colon">:</span></dt>
 <dd class="field-odd"><ul class="simple">
 <li><p><strong>x</strong> (<a class="reference external" href="https://docs.pytorch.org/docs/stable/tensors.html#torch.Tensor" title="(in PyTorch v2.15)"><em>Tensor</em></a>)</p></li>
-<li><p><strong>frame_pos</strong> (<a class="reference external" href="https://docs.pytorch.org/docs/stable/tensors.html#torch.Tensor" title="(in PyTorch v2.15)"><em>Tensor</em></a>)</p></li>
 <li><p><strong>rope_angles</strong> (<a class="reference external" href="https://docs.python.org/3.12/library/stdtypes.html#tuple" title="(in Python v3.12)"><em>tuple</em></a><em>[</em><a class="reference external" href="https://docs.pytorch.org/docs/stable/tensors.html#torch.Tensor" title="(in PyTorch v2.15)"><em>Tensor</em></a><em>, </em><a class="reference external" href="https://docs.pytorch.org/docs/stable/tensors.html#torch.Tensor" title="(in PyTorch v2.15)"><em>Tensor</em></a><em>]</em>)</p></li>
 <li><p><strong>v1</strong> (<a class="reference external" href="https://docs.pytorch.org/docs/stable/tensors.html#torch.Tensor" title="(in PyTorch v2.15)"><em>Tensor</em></a><em> | </em><em>None</em>)</p></li>
 <li><p><strong>commit</strong> (<a class="reference external" href="https://docs.python.org/3.12/library/functions.html#bool" title="(in Python v3.12)"><em>bool</em></a>)</p></li>
@@ -1394,11 +1389,11 @@ nothing to clone. Returned unchanged for the caller to decode.</p>
 <dl class="py method">
 <dt class="sig sig-object py" id="mstar.model.waypoint.components.WaypointDiT.cast_serving_dtypes">
 <span class="sig-name descname"><span class="pre">cast_serving_dtypes</span></span><span class="sig-paren">(</span><span class="sig-paren">)</span><a class="reference internal" href="../_modules/mstar/model/waypoint/components/dit.html#WaypointDiT.cast_serving_dtypes"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#mstar.model.waypoint.components.WaypointDiT.cast_serving_dtypes" title="Link to this definition">#</a></dt>
-<dd><p>bf16 everywhere, then the fp32 islands back to fp32.</p>
+<dd><p>Apply <code class="docutils literal notranslate"><span class="pre">DIT_PRECISION</span></code>: bf16 everywhere but the fp32 islands.</p>
 <p>Called on the <strong>meta</strong> module before <code class="docutils literal notranslate"><span class="pre">to_empty(device)</span></code> so storage is
-allocated directly in the serving dtype. <code class="docutils literal notranslate"><span class="pre">.to(dtype)</span></code> on meta
-preserves the <code class="docutils literal notranslate"><span class="pre">cond_proj</span></code> aliasing (<code class="docutils literal notranslate"><span class="pre">to_empty</span></code> does not), so no
-retie is needed here.</p>
+allocated directly in the serving dtype. The cast keeps each param’s
+identity, so the <code class="docutils literal notranslate"><span class="pre">cond_proj</span></code> aliasing survives it (<code class="docutils literal notranslate"><span class="pre">to_empty</span></code> does
+not), and no retie is needed here.</p>
 <dl class="field-list simple">
 <dt class="field-odd">Return type<span class="colon">:</span></dt>
 <dd class="field-odd"><p><a class="reference internal" href="mstar.model.waypoint.components.dit.html#mstar.model.waypoint.components.dit.WaypointDiT" title="mstar.model.waypoint.components.dit.WaypointDiT"><em>WaypointDiT</em></a></p>
@@ -1433,7 +1428,7 @@ this.</p>
 <span class="sig-name descname"><span class="pre">forward</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">x</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">sigma</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">frame_pos</span></span></em>, <em class="sig-param"><span class="keyword-only-separator o"><abbr title="Keyword-only parameters separator (PEP 3102)"><span class="pre">*</span></abbr></span></em>, <em class="sig-param"><span class="n"><span class="pre">mouse</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">button</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">scroll</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">commit</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">cond_idx</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/mstar/model/waypoint/components/dit.html#WaypointDiT.forward"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#mstar.model.waypoint.components.WaypointDiT.forward" title="Link to this definition">#</a></dt>
 <dd><p>One pass over one latent frame; returns the rectified-flow velocity.</p>
 <p><code class="docutils literal notranslate"><span class="pre">x</span></code> <code class="docutils literal notranslate"><span class="pre">[B,</span> <span class="pre">N,</span> <span class="pre">C,</span> <span class="pre">H,</span> <span class="pre">W]</span></code> (N == 1), <code class="docutils literal notranslate"><span class="pre">sigma</span></code> <code class="docutils literal notranslate"><span class="pre">[B,</span> <span class="pre">N]</span></code>, <code class="docutils literal notranslate"><span class="pre">frame_pos</span></code>
-<code class="docutils literal notranslate"><span class="pre">[B]</span></code> int64 ring clock. Returns <code class="docutils literal notranslate"><span class="pre">[B,</span> <span class="pre">N,</span> <span class="pre">C,</span> <span class="pre">H,</span> <span class="pre">W]</span></code>. <code class="docutils literal notranslate"><span class="pre">commit</span></code> says
+<code class="docutils literal notranslate"><span class="pre">[B]</span></code> int64 frame index. Returns <code class="docutils literal notranslate"><span class="pre">[B,</span> <span class="pre">N,</span> <span class="pre">C,</span> <span class="pre">H,</span> <span class="pre">W]</span></code>. <code class="docutils literal notranslate"><span class="pre">commit</span></code> says
 whether this pass keeps its K/V (False for the four denoise passes,
 True for the fifth); <code class="docutils literal notranslate"><span class="pre">cond_idx</span></code> selects the cached modulation row
 and must match <code class="docutils literal notranslate"><span class="pre">sigma</span></code>.</p>
@@ -1461,7 +1456,7 @@ and must match <code class="docutils literal notranslate"><span class="pre">sigm
 <span class="sig-name descname"><span class="pre">generate_frame</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">noise</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">frame_pos</span></span></em>, <em class="sig-param"><span class="keyword-only-separator o"><abbr title="Keyword-only parameters separator (PEP 3102)"><span class="pre">*</span></abbr></span></em>, <em class="sig-param"><span class="n"><span class="pre">mouse</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">button</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">scroll</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/mstar/model/waypoint/components/dit.html#WaypointDiT.generate_frame"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#mstar.model.waypoint.components.WaypointDiT.generate_frame" title="Link to this definition">#</a></dt>
 <dd><p>Denoise one frame from <code class="docutils literal notranslate"><span class="pre">noise</span></code> <code class="docutils literal notranslate"><span class="pre">[B,</span> <span class="pre">N,</span> <span class="pre">C,</span> <span class="pre">H,</span> <span class="pre">W]</span></code> and commit it.</p>
 <p>Five forwards: 4 frozen + 1 committing, all sharing one <code class="docutils literal notranslate"><span class="pre">frame_pos</span></code>.
-The caller owns the ring clock and advances it once per committed frame.</p>
+The ring counts the committed frame.</p>
 <dl class="field-list simple">
 <dt class="field-odd">Parameters<span class="colon">:</span></dt>
 <dd class="field-odd"><ul class="simple">
@@ -1527,16 +1522,15 @@ fusion, adaLN-modulated MLP.</p>
 </dl>
 <dl class="py method">
 <dt class="sig sig-object py" id="mstar.model.waypoint.components.WaypointDiTBlock.forward">
-<span class="sig-name descname"><span class="pre">forward</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">x</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">frame_pos</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">rope_angles</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">cond</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">ctrl_emb</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">v1</span></span></em>, <em class="sig-param"><span class="keyword-only-separator o"><abbr title="Keyword-only parameters separator (PEP 3102)"><span class="pre">*</span></abbr></span></em>, <em class="sig-param"><span class="n"><span class="pre">commit</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">cond_idx</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/mstar/model/waypoint/components/dit.html#WaypointDiTBlock.forward"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#mstar.model.waypoint.components.WaypointDiTBlock.forward" title="Link to this definition">#</a></dt>
+<span class="sig-name descname"><span class="pre">forward</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">x</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">rope_angles</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">cond</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">ctrl_emb</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">v1</span></span></em>, <em class="sig-param"><span class="keyword-only-separator o"><abbr title="Keyword-only parameters separator (PEP 3102)"><span class="pre">*</span></abbr></span></em>, <em class="sig-param"><span class="n"><span class="pre">commit</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">cond_idx</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/mstar/model/waypoint/components/dit.html#WaypointDiTBlock.forward"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#mstar.model.waypoint.components.WaypointDiTBlock.forward" title="Link to this definition">#</a></dt>
 <dd><p><code class="docutils literal notranslate"><span class="pre">x</span></code> <code class="docutils literal notranslate"><span class="pre">[B,</span> <span class="pre">N*T,</span> <span class="pre">D]</span></code>, <code class="docutils literal notranslate"><span class="pre">cond</span></code>/<code class="docutils literal notranslate"><span class="pre">ctrl_emb</span></code> <code class="docutils literal notranslate"><span class="pre">[B,</span> <span class="pre">N,</span> <span class="pre">D]</span></code> (per frame) -&gt;
 <code class="docutils literal notranslate"><span class="pre">(x,</span> <span class="pre">v1)</span></code>. <code class="docutils literal notranslate"><span class="pre">v1</span></code> is layer 0’s pre-lerp V, threaded down the stack;
 <code class="docutils literal notranslate"><span class="pre">cond_idx</span></code> is the <code class="docutils literal notranslate"><span class="pre">scheduler_sigmas</span></code> slot for the cond_head cache.
-Only <code class="docutils literal notranslate"><span class="pre">f_pos</span></code> reaches this far – RoPE angles are built once at the root.</p>
+RoPE angles are built once at the root.</p>
 <dl class="field-list simple">
 <dt class="field-odd">Parameters<span class="colon">:</span></dt>
 <dd class="field-odd"><ul class="simple">
 <li><p><strong>x</strong> (<a class="reference external" href="https://docs.pytorch.org/docs/stable/tensors.html#torch.Tensor" title="(in PyTorch v2.15)"><em>Tensor</em></a>)</p></li>
-<li><p><strong>frame_pos</strong> (<a class="reference external" href="https://docs.pytorch.org/docs/stable/tensors.html#torch.Tensor" title="(in PyTorch v2.15)"><em>Tensor</em></a>)</p></li>
 <li><p><strong>rope_angles</strong> (<a class="reference external" href="https://docs.python.org/3.12/library/stdtypes.html#tuple" title="(in Python v3.12)"><em>tuple</em></a><em>[</em><a class="reference external" href="https://docs.pytorch.org/docs/stable/tensors.html#torch.Tensor" title="(in PyTorch v2.15)"><em>Tensor</em></a><em>, </em><a class="reference external" href="https://docs.pytorch.org/docs/stable/tensors.html#torch.Tensor" title="(in PyTorch v2.15)"><em>Tensor</em></a><em>]</em>)</p></li>
 <li><p><strong>cond</strong> (<a class="reference external" href="https://docs.pytorch.org/docs/stable/tensors.html#torch.Tensor" title="(in PyTorch v2.15)"><em>Tensor</em></a>)</p></li>
 <li><p><strong>ctrl_emb</strong> (<a class="reference external" href="https://docs.pytorch.org/docs/stable/tensors.html#torch.Tensor" title="(in PyTorch v2.15)"><em>Tensor</em></a>)</p></li>
@@ -1558,8 +1552,7 @@ Only <code class="docutils literal notranslate"><span class="pre">f_pos</span></
 <span class="property"><span class="k"><span class="pre">class</span></span><span class="w"> </span></span><span class="sig-prename descclassname"><span class="pre">mstar.model.waypoint.components.</span></span><span class="sig-name descname"><span class="pre">WaypointPosIds</span></span><span class="sig-paren">(</span><em class="sig-param"><span class="n"><span class="pre">f_pos</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">t_pos</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">y_pos</span></span></em>, <em class="sig-param"><span class="n"><span class="pre">x_pos</span></span></em><span class="sig-paren">)</span><a class="reference internal" href="../_modules/mstar/model/waypoint/components/dit.html#WaypointPosIds"><span class="viewcode-link"><span class="pre">[source]</span></span></a><a class="headerlink" href="#mstar.model.waypoint.components.WaypointPosIds" title="Link to this definition">#</a></dt>
 <dd><p>Bases: <a class="reference external" href="https://docs.python.org/3.12/library/typing.html#typing.NamedTuple" title="(in Python v3.12)"><code class="xref py py-class docutils literal notranslate"><span class="pre">NamedTuple</span></code></a></p>
 <p>The four position streams for one frame, per row of the step batch.</p>
-<p><code class="docutils literal notranslate"><span class="pre">f_pos</span></code> is the <code class="docutils literal notranslate"><span class="pre">[B]</span></code> int64 ring clock (the KV resource’s <code class="docutils literal notranslate"><span class="pre">upsert</span></code>
-takes it); <code class="docutils literal notranslate"><span class="pre">t_pos</span></code> is the <code class="docutils literal notranslate"><span class="pre">[B,</span> <span class="pre">T]</span></code> RoPE time coordinate
+<p><code class="docutils literal notranslate"><span class="pre">f_pos</span></code> is each row’s <code class="docutils literal notranslate"><span class="pre">[B]</span></code> int64 frame index; <code class="docutils literal notranslate"><span class="pre">t_pos</span></code> is the <code class="docutils literal notranslate"><span class="pre">[B,</span> <span class="pre">T]</span></code> RoPE time coordinate
 <code class="docutils literal notranslate"><span class="pre">f_pos</span> <span class="pre">*</span> <span class="pre">ts_mult</span></code>; <code class="docutils literal notranslate"><span class="pre">y_pos</span></code>/<code class="docutils literal notranslate"><span class="pre">x_pos</span></code> are <code class="docutils literal notranslate"><span class="pre">[B,</span> <span class="pre">T]</span></code> token-grid
 coordinates, <code class="docutils literal notranslate"><span class="pre">row</span> <span class="pre">=</span> <span class="pre">i</span> <span class="pre">//</span> <span class="pre">width</span></code> and <code class="docutils literal notranslate"><span class="pre">col</span> <span class="pre">=</span> <span class="pre">i</span> <span class="pre">%</span> <span class="pre">width</span></code>.</p>
 <dl class="field-list simple">
@@ -1699,10 +1692,10 @@ bare normalization (Q/K norm, the two <code class="docutils literal notranslate"
 <div class="pst-scrollable-table-container"><table class="autosummary longtable table">
 <tbody>
 <tr class="row-odd"><td><p><a class="reference internal" href="mstar.model.waypoint.components.attention.html#module-mstar.model.waypoint.components.attention" title="mstar.model.waypoint.components.attention"><code class="xref py py-obj docutils literal notranslate"><span class="pre">attention</span></code></a></p></td>
-<td><p>Waypoint self-attention: fused QKV, value residual, OrthoRoPE, ring cache.</p></td>
+<td><p>Waypoint self-attention: fused QKV, value residual, OrthoRoPE, the ring of frames.</p></td>
 </tr>
 <tr class="row-even"><td><p><a class="reference internal" href="mstar.model.waypoint.components.dit.html#module-mstar.model.waypoint.components.dit" title="mstar.model.waypoint.components.dit"><code class="xref py py-obj docutils literal notranslate"><span class="pre">dit</span></code></a></p></td>
-<td><p>The Waypoint-1.5 DiT: 24 blocks, the 4+1 pass driver, and the world clock.</p></td>
+<td><p>The Waypoint-1.5 DiT: 24 blocks, and the 4+1 pass driver.</p></td>
 </tr>
 <tr class="row-odd"><td><p><a class="reference internal" href="mstar.model.waypoint.components.layers.html#module-mstar.model.waypoint.components.layers" title="mstar.model.waypoint.components.layers"><code class="xref py py-obj docutils literal notranslate"><span class="pre">layers</span></code></a></p></td>
 <td><p>Stateless layer primitives for the Waypoint-1.5 DiT.</p></td>
@@ -1812,7 +1805,7 @@ bare normalization (Q/K norm, the two <code class="docutils literal notranslate"
 </ul>
 </li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#mstar.model.waypoint.components.WaypointAttention"><code class="docutils literal notranslate"><span class="pre">WaypointAttention</span></code></a><ul class="pst-show_toc_level nav section-nav flex-column">
-<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#mstar.model.waypoint.components.WaypointAttention.bind_resources"><code class="docutils literal notranslate"><span class="pre">WaypointAttention.bind_resources()</span></code></a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#mstar.model.waypoint.components.WaypointAttention.bind_state"><code class="docutils literal notranslate"><span class="pre">WaypointAttention.bind_state()</span></code></a></li>
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#mstar.model.waypoint.components.WaypointAttention.forward"><code class="docutils literal notranslate"><span class="pre">WaypointAttention.forward()</span></code></a></li>
 </ul>
 </li>
@@ -1876,7 +1869,7 @@ By M* Team
   
   <div class="footer-item">
     <p class="last-updated">
-  Last updated on Nov 22, 2026.
+  Last updated on Dec 06, 2026.
   <br/>
 </p>
   </div>
