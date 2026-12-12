@@ -336,6 +336,11 @@ class VisionAttention(nn.Module):
         """q and k per head before the rope: unchanged here; a tower with QK norm overrides it."""
         return q, k
 
+    def rotate(self, x: torch.Tensor) -> torch.Tensor:
+        """The rope's rotation of each head: the halves swapped, as Qwen's cos and sin are laid out; a tower whose
+        rope pairs adjacent channels overrides it."""
+        return _rotate_half(x)
+
     def forward(
         self,
         hidden_states: torch.Tensor,
@@ -360,8 +365,8 @@ class VisionAttention(nn.Module):
         dtype = q.dtype
         c, s = cos.unsqueeze(-2).float(), sin.unsqueeze(-2).float()
         qf, kf = q.float(), k.float()
-        q = ((qf * c) + (_rotate_half(qf) * s)).to(dtype)
-        k = ((kf * c) + (_rotate_half(kf) * s)).to(dtype)
+        q = ((qf * c) + (self.rotate(qf) * s)).to(dtype)
+        k = ((kf * c) + (self.rotate(kf) * s)).to(dtype)
 
         if self.state is not None:
             self.state.add(self.layer, k=k, v=v)
