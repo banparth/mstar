@@ -29,6 +29,8 @@ another request still reads it, and that request's KV cache is overwritten.
   arena, so the code under check is the real one, not a copy.
 - `BuggyArena` in `check_arena.py`: the real arena with one planted bug.
   `release` frees a page when its owner count drops to 1 instead of 0.
+- `page_arena.dfy`, `page_arena_bug.dfy`: the proof, below.
+- `compare_with_python.py`: checks the proof's Dafny copy against `arena.py`.
 
 ## Run it
 
@@ -93,16 +95,54 @@ Dafny program verifier finished with 2 verified, 1 error
 
 Line 29 is rule 2, the rule the model checker found broken.
 
+## Does the Dafny copy match arena.py?
+
+The proof is about the Dafny copy. Nothing in Dafny ties it to `arena.py`:
+the copy was written by hand from that code, so it must be checked against it.
+`compare_with_python.py` does that check:
+
+1. Dafny turns `page_arena.dfy` into Python (`dafny build --target py`).
+2. The script runs that Python and the real `PythonPageArena` on every step
+   sequence `check_arena.py` explores.
+3. After every step it compares the owner counts and the free list, in order.
+
+`--wrong-copy` first changes one line of the copy: release puts a freed page
+at the front of the free list instead of the back. Output on main at 62b23c6946:
+
+```
+comparing page_arena.dfy with arena.py: 3 pages, requests A, B
+dafny verify: Dafny program verifier finished with 12 verified, 0 errors
+same owner counts and free list after every step (408 steps compared)
+
+comparing a WRONG Dafny copy with arena.py: 3 pages, requests A, B
+dafny verify: Dafny program verifier finished with 12 verified, 0 errors
+they differ after these steps (4 steps compared):
+  1. A acquire page 0
+  2. A release page 0
+  arena.py:  owners [0, 0, 0], free list [1, 2, 0]
+  Dafny copy: owners [0, 0, 0], free list [0, 1, 2]
+
+comparing page_arena.dfy with arena.py: 4 pages, requests A, B, C
+dafny verify: Dafny program verifier finished with 12 verified, 0 errors
+same owner counts and free list after every step (51648 steps compared)
+```
+
+The wrong copy still passes the proof, because the three rules don't depend
+on the order of the free list. Only the comparison with the real code catches it.
+
 ## What this does and doesn't show
 
 - The checker runs the real Python. Its "every rule held" covers only the
   sizes it searched.
-- The proof covers every size, but it proves the Dafny copy, not `arena.py`.
-  If `arena.py` changes, the copy must be changed by hand to match. Proving
-  the shipped code itself needs code written in a language with a prover
-  (Dafny, or Verus for Rust).
-- Both check only the three rules above, and only the three steps modelled.
-  `give_back`, `seal` and streams are left out.
+- The proof covers every size, but only for the Dafny copy. The comparison
+  shows the copy and `arena.py` agree at small sizes. Run it again whenever
+  `arena.py` changes. Proving the shipped code itself, with no copy, needs code
+  written in a language with a prover (Dafny, or Verus for Rust).
+- M* uses the Rust arena (`rust/src/page_arena.rs`) when the extension is
+  built. None of these files check it.
+- All three check only the three rules above, and only the three steps
+  modelled. `give_back`, `seal`, streams, `acquire(n)` for n > 1 and releasing
+  several pages in one call are left out.
 - The same search, done on a separate model written in TLA+ instead of on the
   code, is the usual way to check a protocol such as KV admission and
   preemption (`mstar/engine/resources/kv/manager.py`), whose stalls

@@ -9,7 +9,7 @@
 // hold after any sequence of steps. Dafny checks each of these claims itself;
 // a lemma with an empty body {} means Dafny needed no help.
 
-type Req(==)  // a request: any type, so any number of requests
+type Req = string  // a request, by name: there are infinitely many names, so any number of requests
 
 // The arena's state, as PythonPageArena keeps it, plus `holders`: which
 // requests hold each page. `holders` exists only in the proof, to state the rules.
